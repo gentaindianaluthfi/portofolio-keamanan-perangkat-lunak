@@ -2,7 +2,6 @@
 
 ## Identitas Kelompok
 - **Nama / NIM 1:** Genta Indiana Luthfi / 6304240080
-- **Nama / NIM 2:** -
 - **Kelas:** D4 Rekayasa Perangkat Lunak (RPL 5 C)
 - **Dosen Pengampu:** Muhammad Asep Subandri, M.Kom
 
